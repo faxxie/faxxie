@@ -22,10 +22,6 @@
   <img src="obrázek_2026-11-28_162907701.png" width="400" />
 </p>
 
-<p align="center">
-  <sub><a href="https://rentry.co/7fszfurx">matching</a> &nbsp;&nbsp;&nbsp; ♡ &nbsp;&nbsp;&nbsp; <a href="https://github.com/lullenhearts">lu</a></sub>
-</p>
-
 <br><br>
 
 <sub>
