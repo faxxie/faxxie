@@ -3,7 +3,7 @@
 <p align="center">
   &nbsp; ۫&nbsp;
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/larps-67k-FF2C2C?style=flat-square&labelColor=4292C6"/>
+  <img src="https://img.shields.io/badge/larps-67k-bca583?style=flat-square&labelColor=685656"/>
 </p>
 
 <p align="center">
@@ -17,17 +17,17 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=FFD300&center=true&vCenter=true&width=600&height=40&lines=b+b+buggin" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=96816c&center=true&vCenter=true&width=600&height=40&lines=b+b+buggin" />
 </p>
 
 <p align="center">
-  <img src="obrázek_2026-11-28_162907701.png" width="400" />
+  <img src="mybeloved.png" width="360" />
 </p>
 
 <br><br>
 
 <sub>
-⋮ ────────────── ⋮ tf u lookin at mate
+𓎢𓎠𓎟𓎠𓎡
 </sub>
 
 </div>
