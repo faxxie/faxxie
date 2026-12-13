@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="mybeloved.png" width="400" />
+  <img src="bbbuggin.png" width="400" />
 </p>
 
 <br><br>
