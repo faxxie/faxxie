@@ -24,12 +24,7 @@
   <img src="dddd.png" width="400" />
 </p>
 
-</div>
-
-https://github.com/user-attachments/assets/5c8fd20f-9de6-4689-9623-0c2d814e10ab
-
-<div align="center">
-
+[video](https://pin.it/6OzPzZLeA)
 
 <br><br>
 
