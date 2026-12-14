@@ -24,7 +24,11 @@
   <img src="dddd.png" width="400" />
 </p>
 
-[video](https://pin.it/6OzPzZLeA)
+``
+<p align="center">
+  <video src="https://github.com/user-attachments/assets/5c8fd20f-9de6-4689-9623-0c2d814e10ab" controls muted width="400"></video>
+</p>
+```
 
 <br><br>
 
