@@ -3,11 +3,11 @@
 <p align="center">
   &nbsp; ۫&nbsp;
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/larps-67k-7a5948?style=flat-square&labelColor=2d3031"/>
+  <img src="https://img.shields.io/badge/larps-67k-7a5948?style=flat-square&labelColor=3a3d3c"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=FF2C2C&center=true&vCenter=true&width=600&height=40&lines=can+i+still+catch+up+to+you?" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=EC5300&center=true&vCenter=true&width=600&height=40&lines=can+i+still+catch+up+to+you?" />
 </p>
 
 <p align="center">
