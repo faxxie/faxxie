@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=96816c&center=true&vCenter=true&width=600&height=40&lines=they+will+always+leave" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1000&color=FF2C2C&center=true&vCenter=true&width=600&height=40&lines=extra+cheese+extra+please" />
 </p>
 
 <p align="center">
