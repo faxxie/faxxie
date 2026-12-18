@@ -3,7 +3,7 @@
 <p align="center">
   &nbsp; ۫&nbsp;
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/larps-67k-FF5C00?style=flat-square&labelColor=FF2C2C"/>
+  <img src="https://img.shields.io/badge/larps-67k-7a5948?style=flat-square&labelColor=2d3031"/>
 </p>
 
 <p align="center">
