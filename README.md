@@ -17,7 +17,7 @@
   &nbsp;&nbsp;&nbsp;˖&nbsp;&nbsp;&nbsp;
   <a href="https://en.pronouns.page/@Alxino"><img src="https://img.shields.io/badge/PRONOUNS-000000?style=plain&labelColor=000000" /></a>
   &nbsp;&nbsp;&nbsp;˖&nbsp;&nbsp;&nbsp;
-  <a href="https://rentry.co/7fszfurx"><img src="https://img.shields.io/badge/MATCHING-000000?style=plain&labelColor=000000" /></a>
+  <a href="https://https://rentry.co/faxxie"><img src="https://img.shields.io/badge/MATCHING-000000?style=plain&labelColor=000000" /></a>
 </p>
 
 <p align="center">
