@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="WHOtf.png" width="400" />
+  <img src="Opera Snímek_2026-12-26_162853_discord.com.png" width="400" />
 </p>
 
 https://github.com/user-attachments/assets/fe5214aa-6f80-428c-bc7b-c3f340c8f6cc
