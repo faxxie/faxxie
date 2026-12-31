@@ -24,4 +24,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=17&duration=4000&pause=1000&color=a0a0a0&center=true&vCenter=true&width=600&height=40&lines=Im+saying+that+if+everyone+is+special+to+you,+nobody+is." />
 </p>
 
+<p align="center">
+  <img src="Real.jpg" width="400" />
+</p>
+
 </div>
